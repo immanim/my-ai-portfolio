@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
-DEPT: 
-BRANCH: 
+NAME : Immanuvel M
+DEPT: MECHATRONICS
+BRANCH: Bachelor of Engineering(B.E.)
