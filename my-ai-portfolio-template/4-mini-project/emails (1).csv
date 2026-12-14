@@ -1,0 +1,121 @@
+email_id,sender,subject,body,has_link,label
+EM0001,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0002,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0003,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0004,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0005,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0006,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0007,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0008,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0009,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0010,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0011,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0012,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0013,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0014,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0015,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0016,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0017,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0018,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0019,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0020,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
+EM0021,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0022,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0023,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0024,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0025,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0026,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0027,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0028,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0029,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0030,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0031,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0032,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0033,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0034,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0035,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0036,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0037,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0038,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0039,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0040,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
+EM0041,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0042,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0043,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0044,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0045,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0046,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0047,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0048,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0049,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0050,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0051,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0052,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0053,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0054,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0055,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0056,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0057,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0058,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0059,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0060,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
+EM0061,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0062,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0063,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0064,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0065,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0066,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0067,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0068,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0069,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0070,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0071,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0072,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0073,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0074,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0075,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0076,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0077,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0078,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0079,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0080,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
+EM0081,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0082,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0083,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0084,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0085,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0086,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0087,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0088,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0089,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0090,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0091,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0092,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0093,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0094,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0095,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0096,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0097,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0098,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0099,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0100,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
+EM0101,billing@example.com,Team meeting agenda for Thursday,"Hello team, the agenda for Thursday's meeting is attached. Please share any additions before noon.",No,Legitimate
+EM0102,account-check@example.net,Urgent: Verify your account,We noticed unusual activity. Please review your account using the link below.,Yes,Phishing
+EM0103,support@example.com,Your monthly statement is ready,Your monthly statement is ready in your account. This is a routine notification for your records.,Yes,Legitimate
+EM0104,secure-notice@example.org,Your mailbox will be suspended,Your mailbox is scheduled for suspension. Confirm your details to keep access.,Yes,Phishing
+EM0105,hr@example.com,Class timetable update,The class timetable has been updated. Please check the department notice board for the latest version.,No,Legitimate
+EM0106,billing-alert@example.net,Unusual sign-in detected,A sign-in needs your attention. Visit the review page to verify your identity.,Yes,Phishing
+EM0107,security@example.com,Project review notes,Here are the notes from our project review. The next review is planned for the date discussed.,No,Legitimate
+EM0108,service-team@example.org,Payment failed - action required,The recent payment could not be processed. Review the billing information.,Yes,Phishing
+EM0109,newsletter@example.com,Library hours this week,The library will follow its regular weekday hours this week. Contact the desk if you need assistance.,No,Legitimate
+EM0110,account-check@example.net,You have won a reward,You were selected for a special reward. Open the link to view the details.,Yes,Phishing
+EM0111,alerts@example.com,Order confirmation,Thank you for your order. This message confirms that we received it and are preparing the next update.,Yes,Legitimate
+EM0112,secure-notice@example.org,Update your password immediately,Your password needs an urgent update. Use the account page to continue.,Yes,Phishing
+EM0113,offers@example.com,Thank you for your feedback,Thank you for completing our feedback form. Your comments have been shared with the relevant team.,No,Legitimate
+EM0114,billing-alert@example.net,Delivery problem: confirm your details,We could not complete delivery. Confirm the delivery information on the linked page.,Yes,Phishing
+EM0115,admin@example.com,Updated holiday schedule,The updated holiday schedule is attached for your reference. Please contact HR with any questions.,No,Legitimate
+EM0116,service-team@example.org,Final notice about your invoice,An invoice needs attention today. Open the attached account page for details.,No,Phishing
+EM0117,delivery@example.com,Workshop registration details,Your workshop registration is confirmed. We will share the venue details before the event.,Yes,Legitimate
+EM0118,account-check@example.net,Your account access is limited,Some account features are temporarily limited. Verify your information to restore access.,Yes,Phishing
+EM0119,studentdesk@example.com,Weekly newsletter,"Here is this week's newsletter with department updates, upcoming events, and useful announcements.",No,Legitimate
+EM0120,secure-notice@example.org,Claim your complimentary gift,A complimentary gift is waiting. Follow the link to see the claim details.,Yes,Phishing
