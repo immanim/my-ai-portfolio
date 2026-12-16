@@ -1,15 +1,20 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:** Immanuvel M
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+I am a Mechatronics Engineering student interested in Artificial Intelligence and emerging technologies. Through this training, I am learning to use AI tools for problem-solving, coding, productivity and real-world applications.
 
 ## Skills I learned
-- 
-- 
+- Prompt Engineering
+
+- Generative AI Tools
+
+- Python Programming and Debugging
+
+- Critical Thinking and Problem Solving
 
 ## My work
 | Day | Folder | What is inside |
