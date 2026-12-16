@@ -34,7 +34,7 @@ REQUIRED_COLUMNS = [
     "label"
 ]
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 
 # --------------------------------------------------
 # GROQ API CONFIGURATION
