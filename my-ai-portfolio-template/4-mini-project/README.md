@@ -17,6 +17,7 @@ The system uses machine learning techniques to analyze email information and cla
 - Reduce the risk of online phishing attacks.
 
 ## Dataset
+
 The project uses a synthetic email dataset named `emails.csv`.
 
 The dataset contains the following columns:
@@ -30,6 +31,23 @@ The dataset contains the following columns:
 | has_link | Indicates whether the email contains a link |
 | label | Phishing or Legitimate |
 
+## Application File
+
+The project includes an `app.py` Python file that runs the phishing email detection application.
+
+**Main functionalities:**
+- Accepts email input from users.
+- Analyzes email content.
+- Uses the trained machine learning model for prediction.
+- Displays whether the email is Phishing or Legitimate.
+
+## Project Files
+
+- `emails.csv` – Email dataset.
+- `app.py` – Main application file.
+- `README.md` – Project documentation.
+- `requirements.txt`.
+- 
 ## Technologies Used
 - Python
 - Artificial Intelligence
@@ -67,7 +85,7 @@ The system classifies an input email as:
 - Add URL and attachment analysis.
 
 ## Author
-Mechatronics Engineering Student
+Immanuvel,Mechatronics Engineering Student.
 
 ## Conclusion
 This project demonstrates how Artificial Intelligence and Machine Learning can be used to identify phishing emails and improve cybersecurity.
