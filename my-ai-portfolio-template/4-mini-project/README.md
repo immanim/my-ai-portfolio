@@ -47,7 +47,7 @@ The project includes an `app.py` Python file that runs the phishing email detect
 - `app.py` – Main application file.
 - `README.md` – Project documentation.
 - `requirements.txt`.
-- 
+  
 ## Technologies Used
 - Python
 - Artificial Intelligence
@@ -85,7 +85,7 @@ The system classifies an input email as:
 - Add URL and attachment analysis.
 
 ## Author
-Immanuvel,Mechatronics Engineering Student.
+Immanuvel, Mechatronics Engineering Student.
 
 ## Conclusion
 This project demonstrates how Artificial Intelligence and Machine Learning can be used to identify phishing emails and improve cybersecurity.
