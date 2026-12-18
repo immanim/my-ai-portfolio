@@ -8,14 +8,15 @@
 I am a Mechatronics Engineering student interested in Artificial Intelligence and emerging technologies. Through this training, I am learning to use AI tools for problem-solving, coding, productivity and real-world applications.
 
 ## Skills I learned
-- Prompt Engineering
 
-- Generative AI Tools
+Through this Generative AI portfolio, I learned and practised the following skills:
 
-- Python Programming and Debugging
-
-- Critical Thinking and Problem Solving
-
+- **Prompt Engineering:** Writing effective prompts and improving AI responses.
+- **AI-Assisted Coding:** Using AI to generate, understand, debug and improve code.
+- **AI Productivity:** Using AI to create summaries, professional emails and presentation outlines.
+- **AI Application Development:** Building an AI-powered Phishing Email Detector.
+- **Testing and Debugging:** Testing applications, identifying errors and fixing bugs.
+- **Responsible AI:** Understanding the importance of accuracy, privacy and responsible use of AI.
 ## My work
 | Day | Folder | What is inside |
 |-----|--------|----------------|
